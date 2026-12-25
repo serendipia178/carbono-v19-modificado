@@ -1,15 +1,10 @@
 # Carbono v19 modificado
 
-Carbono v19 modificado
+Repositorio creado con CAFÉ EXPRESS · Publicador APK.
 
-Versión 1.0. Código abierto bajo licencia MIT. © 2026 Fernando Juan.
+- `www/index.html`: tu app.
+- `capacitor.config.json` y `package.json`: configuración del compilador.
+- `.github/workflows/build.yml`: receta de compilación.
 
-## Descargar
-
-El APK de depuración se publica en la sección **Releases** de este repositorio.
-Ábrelo desde el móvil y permite la instalación desde el navegador si Android lo pide.
-
-## Compilar
-
-Se compila con GitHub Actions (ver `.github/workflows/build-apk.yml`).
-Para compilarlo en tu ordenador, abre el proyecto con Android Studio.
+Para volver a compilar sin la app: pestaña **Actions** → **build-apk** → **Run workflow**.
+El APK aparece en **Releases**.
